@@ -127,8 +127,34 @@
         }
     }
 
-    function solicitarSenhas($senha)
+    function solicitarSenhas($senha){
+        $senhaBD = 1234;
+        if ($senha == $senhaBD){
+            return "Senha correta ! Bem-Vindo";
+        }else{
+            return "Senha Incorreta ! Tente novamente";
+        }
+    }
 
+    function verificacaoIdade($idade){
+        if ($idade < 15){
+            return "Você é criança";
+        }else if($idade >= 15 && $idade <=19){
+            return "Você é jovem";
+        }else if($idade >=20 && $idade <= 50){
+            return "Você é adulto";
+        }else{
+            return "Você é idoso";
+        }
+    }
+
+    function numeroPar($num){
+        if ($num % 2 == 0){
+            return "Esse número é par";
+        }else{
+            return "Esse número é impar";
+        }
+    }
 
 
 ?>

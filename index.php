@@ -16,9 +16,9 @@
     <button><a href="exercicio07.php">Exercicio 07</a></button>
     <button><a href="exercicio08.php">Exercicio 08</a></button>
     <button><a href="exericio09.php">Exercicio 09</a></button>
-    <button> Exercicio 10 </button>
-    <button> Exercicio 11 </button>
-    <button> Exercicio 12 </button>
+    <button><a href="exercicio10.php">Exercicio 10</a></button>
+    <button><a href="exercicio11.php">Exercicio 11</a><button>
+    <button><a href="exercicio12.php">Exercicio 12</a><button>
     <button> Exercicio 13 </button>
     <button> Exercicio 14 </button>
     <button> Exercicio 15 </button>
